@@ -14,4 +14,4 @@ I’m building practical skills in Python automation, web development, and IT.
 - [Orbit: 90-Day Tracker](https://github.com/Martins-Fred/orbit-90-day-tracker) — a web app built with HTML, CSS, and JavaScript.
 - [Networking from Zero](https://github.com/Martins-Fred/networking-from-zero) — my networking lessons and practical labs.
 
-I use AI as a learning assistant: I ask questions, review suggestions, and work to understand the code and the decisions behind it.
+I’m developing an AI-native engineering workflow: I work with AI as a technical collaborator to explore ideas, build and review projects, solve problems, and deepen my understanding of the code and decisions behind them.
