@@ -3,7 +3,6 @@ London-based developer building from scratch in Python, IT networks and cloud co
 - *Current focus:* Python, Git, PowerShell, Linux, SQL, the cloud, and IT network security.
 - *Background:* ex big tech trust and safety analyst and multilingual content moderator, with ML product development experience. Previously a geopolitical consultant. MA graduate in international relations and legal affairs, with UK tobacco industry experience.
 
-\# You do not want AI doing your learning for you. You want AI taking care of peripheral work so you have more time to learn.
 ## Start here
 
 I’m building practical skills in Python automation, web development, and IT.
@@ -14,4 +13,4 @@ I’m building practical skills in Python automation, web development, and IT.
 - [Orbit: 90-Day Tracker](https://github.com/Martins-Fred/orbit-90-day-tracker) — a web app built with HTML, CSS, and JavaScript.
 - [Networking from Zero](https://github.com/Martins-Fred/networking-from-zero) — my networking lessons and practical labs.
 
-I’m developing an AI-native engineering workflow: I work with AI as a technical collaborator to explore ideas, build and review projects, solve problems, and deepen my understanding of the code and decisions behind them.
+I use AI tools to explore ideas, review code, and support my learning. I’m responsible for understanding and verifying the code I include.
