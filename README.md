@@ -1,4 +1,4 @@
-London-based developer building from scratch in Python, IT networks and cloud computing, teaching myself computer science subjects. Aspiring engineer.
+London-based developer building from scratch in Python, IT networks and cloud computing, teaching myself computer science subjects. Engineer in beta.
 
 - *Current focus:* Python, Git, PowerShell, Linux, SQL, the cloud, and IT network security.
 - *Background:* ex big tech trust and safety analyst and multilingual content moderator, with ML product development experience. Previously a geopolitical consultant. MA graduate in international relations and legal affairs, with UK tobacco industry experience.
