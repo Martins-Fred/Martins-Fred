@@ -5,7 +5,7 @@ London-based independent developer building from scratch in Python, Linux, IT ne
 
 ## Start here
 
-I’m building practical skills in Python automation, Linux, the Cloud, and IT.
+I’m building practical skills in CS, Python automation, Linux, and IT.
 
 - [Python Media Automation](https://github.com/Martins-Fred/python-media-automation) — 20 command-line exercises covering files, text, images, colour, audio, and speech, with tests and a practice workbook.
 - [Food Logo Automation Lab](https://github.com/Martins-Fred/ml-food-logo-automation-lab) — a Python command-line project that creates procedural logo images and includes tests.
