@@ -1,7 +1,7 @@
 London-based independent developer building from scratch in Python, Linux, IT networks while teaching myself computer science subjects (ex QMUL CS Msc student). 
 
 - *Current focus:* CS subjects, Python, Git, PowerShell, Linux, IT networks, IT fundamentals.
-- *Background:* ex big tech trust and safety analyst and multilingual content moderator, with ML product development experience. Previously a UK tobacco industry legal affairs executive. MA graduate in politics and international relations and in 2026 Russel group computer science drop out.
+- *Background:* ex big tech trust and safety analyst and multilingual content moderator, with ML product development experience. Previously a UK tobacco industry legal affairs executive. MA graduate in politics and international relations and former QMUL MSc Computer Science student.
 
 ## Start here
 
